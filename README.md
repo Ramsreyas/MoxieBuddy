@@ -21,7 +21,7 @@ Precision: ~60-75% (after partial manual verification)
 
 ## Setup & Run
 
-#### - git clone https://github.com/yourusername/MoxieBuddy.git
+#### - git clone https://github.com/Ramsreyas/MoxieBuddy.git
 #### - cd MoxieBuddy
 
 ### *Create virtual environment*
@@ -31,7 +31,7 @@ Precision: ~60-75% (after partial manual verification)
 #### - venv\Scripts\activate      # Windows
 
 ### *Install dependencies*
-#### - pip install pandas numpy
+#### - pip install -r requirements.txt
 
 ### *Add Your Data*
 #### Export WhatsApp chat:
@@ -45,6 +45,7 @@ python step1_structural_recon.py
 python step2_hybrid_windowing.py      
 python step3_enhanced_filtering.py
 
+## Refer project structure above for more clarity of how my directory was structured
 ### Check Results
 
 Open `output/step3_high_confidence.csv` — this is your clean dataset.
