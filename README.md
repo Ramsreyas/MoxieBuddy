@@ -163,3 +163,5 @@ disambiguation_conf    - Can we link to specific image?
 #### ~300 batch responses need manual work (see step3_batch_ambiguous_for_annotation.csv)
 
 ## Note: Check code comments in each script for more understanding!
+
+### Output CSV files are regenerable, I was unable to add them in github. contact me if required
